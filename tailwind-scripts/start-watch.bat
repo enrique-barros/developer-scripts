@@ -7,7 +7,7 @@ REM -------------------------------
 title Tailwind Dev Server
 
 REM Notify the user that Tailwind is starting
-echo Iniciando Tailwind en modo watch...
+echo Starting Tailwind in watch mode...
 echo.
 
 REM Run the Tailwind CLI to compile input.css to output.css and watch for changes
